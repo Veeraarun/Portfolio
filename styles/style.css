@@ -1238,3 +1238,46 @@ html {
     padding: 0 0.35rem;
   }
 }
+
+
+/* Mobile wordmark placement and reset */
+@media (max-width: 768px) {
+  nav.top-nav {
+    position: fixed !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-end !important;
+  }
+
+  nav.top-nav > a.nav-brand {
+    display: inline-flex !important;
+    position: absolute !important;
+    left: 1.15rem !important;
+    top: 50% !important;
+    transform: translateY(-50%) !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    color: #f5fff5 !important;
+    font-family: "Fira Code", monospace !important;
+    font-size: 1rem !important;
+    font-weight: 600 !important;
+    letter-spacing: -0.06em !important;
+    line-height: 1 !important;
+    text-decoration: none !important;
+    text-transform: none !important;
+    white-space: nowrap !important;
+    z-index: 2 !important;
+  }
+
+  nav.top-nav > a.nav-brand span {
+    color: #17aa00 !important;
+  }
+
+  nav.top-nav > button.nav-toggle {
+    position: relative !important;
+    z-index: 3 !important;
+    margin-left: auto !important;
+  }
+}
