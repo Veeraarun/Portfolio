@@ -242,3 +242,30 @@ body{font-size:1.15rem;line-height:1.75}
   .section-heading h2,.about-copy h2{font-size:2.05rem}
   .contact-section h2{font-size:2.4rem}
 }
+
+
+/* Contrast and card-surface refinement. */
+.project-card{
+  background:linear-gradient(145deg,#414141,#383838);
+  border-color:rgba(42,42,42,.22);
+}
+.project-info{color:#F0F0F0}
+.project-info p{color:#E0E0E0}
+.project-topline{color:#D0D0D0}
+.project-image{background:#454545}
+.text-card-art{background:linear-gradient(135deg,#454545,#383838)}
+.portrait-frame:after{background:linear-gradient(transparent,rgba(42,42,42,.18))}
+.about-photo{background:#454545}
+
+/* Skill and education tags sit on silver panels, so use charcoal text there. */
+.skill-panel .skill-pills span,
+.journey-card .tag-row span{
+  color:#2A2A2A;
+  background:rgba(42,42,42,.08);
+  border-color:rgba(42,42,42,.24);
+}
+.skill-panel .skill-pills span:hover,
+.journey-card .tag-row span:hover{
+  background:rgba(225,6,0,.1);
+  border-color:rgba(225,6,0,.4);
+}
