@@ -35,7 +35,7 @@
         <p class="hero-description">Computer Science and Business Systems student and aspiring software developer. I enjoy building practical applications, exploring AI, and solving problems through technology.</p>
         <div class="hero-actions">
           <a class="button button-primary" href="#projects">Explore my work <span aria-hidden="true">↗</span></a>
-          <a class="button button-ghost" href="https://drive.google.com/file/d/1U4OjTXIPRtWP8CHAxZtSH0mzJa6DVU-h/view?usp=drive_link" target="_blank" rel="noopener noreferrer">View resume <span aria-hidden="true">↗</span></a>
+          <button class="button button-ghost" id="openResume" type="button">View resume <span aria-hidden="true">↗</span></button>
         </div>
         <div class="hero-meta"><span>Based in Coimbatore, India</span><span class="meta-divider"></span><span>Graduating 2027</span></div>
       </div>
@@ -113,6 +113,16 @@
       <div class="contact-card"><span class="contact-card-label">GET IN TOUCH</span><a href="mailto:veeraarun690@gmail.com">veeraarun690@gmail.com <span>↗</span></a><div class="social-links"><a href="https://www.linkedin.com/in/veera-arun-v" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="https://github.com/Veeraarun" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://x.com/https_veera" target="_blank" rel="noopener noreferrer">X ↗</a></div></div>
     </section>
   </main>
+  <dialog class="resume-dialog" id="resumeDialog" aria-labelledby="resumeTitle">
+    <div class="resume-window">
+      <div class="resume-header">
+        <div><p class="eyebrow">PROFILE / RESUME</p><h2 id="resumeTitle">Veera Arun V <span class="accent">— Resume</span></h2></div>
+        <button class="resume-close" id="closeResume" type="button" aria-label="Close resume preview">×</button>
+      </div>
+      <div class="resume-preview"><iframe title="Veera Arun V resume preview" src="https://drive.google.com/file/d/1U4OjTXIPRtWP8CHAxZtSH0mzJa6DVU-h/preview" loading="lazy" allow="autoplay"></iframe></div>
+      <div class="resume-footer"><div><span class="resume-footer-label">WANT TO DISCUSS AN OPPORTUNITY?</span><p>I am happy to connect and talk about how I can contribute.</p></div><a class="button button-primary" href="mailto:veeraarun690@gmail.com?subject=Opportunity%20for%20Veera%20Arun">Contact me <span aria-hidden="true">↗</span></a></div>
+    </div>
+  </dialog>
   <footer class="site-footer section-wrap"><a class="brand" href="#home"><span class="brand-mark">V.</span><span>veera<span class="brand-muted">/dev</span></span></a><p>Designed & built by Veera Arun V · <span id="year">2026</span></p><a class="back-top" href="#home">Back to top ↑</a></footer>
 </body>
 </html>

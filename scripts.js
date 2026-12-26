@@ -8,6 +8,23 @@ document.addEventListener("DOMContentLoaded", () => {
 
   if (year) year.textContent = String(new Date().getFullYear());
 
+  const resumeDialog = document.getElementById("resumeDialog");
+  const openResume = document.getElementById("openResume");
+  const closeResume = document.getElementById("closeResume");
+
+  openResume?.addEventListener("click", () => {
+    if (resumeDialog && typeof resumeDialog.showModal === "function") resumeDialog.showModal();
+  });
+
+  closeResume?.addEventListener("click", () => resumeDialog?.close());
+
+  resumeDialog?.addEventListener("click", (event) => {
+    if (event.target === resumeDialog) resumeDialog.close();
+  });
+
+  resumeDialog?.addEventListener("close", () => openResume?.focus());
+
+
   const setMenuOpen = (open) => {
     if (!toggle || !menu) return;
     toggle.setAttribute("aria-expanded", String(open));
