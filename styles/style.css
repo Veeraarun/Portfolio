@@ -136,3 +136,19 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--green);outline-offs
 .resume-footer p{margin-top:.35rem;color:var(--muted);font-size:.75rem}
 .resume-footer .button{flex-shrink:0}
 @media(max-width:600px){.resume-dialog{width:calc(100% - 1rem);max-height:calc(100dvh - 1rem);border-radius:12px}.resume-window{max-height:calc(100dvh - 1rem)}.resume-header{padding:.9rem 1rem}.resume-header h2{font-size:1rem}.resume-preview{height:62dvh;min-height:250px}.resume-footer{align-items:stretch;flex-direction:column;padding:1rem;gap:.85rem}.resume-footer .button{justify-content:center;width:100%}}
+
+
+/* Hello World entry animation */
+.site-loader{position:fixed;inset:0;z-index:2000;display:grid;place-items:center;padding:1.5rem;background:#080b09;animation:loader-exit .45s ease 1.35s forwards}
+.loader-content{width:min(420px,100%);text-align:center;animation:loader-content-in .55s ease both}
+.loader-label,.loader-signature{font:500 .62rem/1.5 var(--mono);letter-spacing:.16em;color:#849487}
+.loader-message{margin:1.15rem 0 1.45rem;color:var(--text);font:800 clamp(2.2rem,8vw,3.5rem)/1.1 var(--sans);letter-spacing:-.075em}
+.loader-cursor{display:inline-block;margin-left:.12em;color:var(--green);animation:loader-blink .65s steps(2,end) infinite}
+.loader-track{height:2px;width:min(230px,75%);margin:0 auto 1.2rem;overflow:hidden;background:rgba(157,242,106,.13)}
+.loader-track span{display:block;width:100%;height:100%;background:var(--green);transform:scaleX(0);transform-origin:left;animation:loader-progress 1.15s cubic-bezier(.65,0,.35,1) .08s forwards;box-shadow:0 0 12px rgba(157,242,106,.65)}
+.loader-signature{font-size:.55rem;letter-spacing:.12em}.loader-signature span{padding:0 .35rem;color:var(--green)}
+@keyframes loader-progress{to{transform:scaleX(1)}}
+@keyframes loader-blink{50%{opacity:0}}
+@keyframes loader-content-in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+@keyframes loader-exit{to{opacity:0;visibility:hidden;pointer-events:none}}
+@media(prefers-reduced-motion:reduce){.site-loader{animation-duration:.01ms;animation-delay:.15s}.loader-track span{animation-duration:.01ms;animation-delay:0ms}.loader-cursor{animation:none}}
