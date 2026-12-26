@@ -293,3 +293,24 @@ body{font-size:1.15rem;line-height:1.75}
   .project-info p{min-height:0}
 }
 
+
+
+/* Subtle content-size adjustment: a small lift to reading copy only. */
+.hero-description{font-size:1.17rem}
+.project-info p,
+.skill-panel p,
+.journey-card p,
+.about-copy>p:not(.eyebrow),
+.contact-description,
+.section-note{
+  font-size:1.05rem;
+}
+@media(max-width:700px){
+  .hero-description{font-size:1.13rem}
+  .project-info p,
+  .skill-panel p,
+  .journey-card p,
+  .about-copy>p:not(.eyebrow),
+  .contact-description,
+  .section-note{font-size:1.05rem}
+}
