@@ -204,3 +204,13 @@ body{background:linear-gradient(135deg,rgba(255,255,255,.22),transparent 42%),va
 .nav-toggle{background:#2A2A2A}
 .nav-toggle span{background:#C0C0C0}
 @media(max-width:700px){.nav-list{background:rgba(192,192,192,.99);border-bottom-color:rgba(42,42,42,.2)}.nav-list a{color:#2A2A2A}.nav-list .nav-contact{color:#E10600}}
+
+
+/* Typography: Cinzel display headings + Crimson Text reading text. */
+:root{--sans:"Crimson Text",Georgia,serif;--display:"Cinzel",Georgia,serif}
+body{font-family:var(--sans);font-size:1.08rem;line-height:1.7}
+h1,h2,h3,h4,h5,h6,.loader-message{font-family:var(--display);font-weight:600;letter-spacing:normal}
+.hero h1{font-weight:600;letter-spacing:-.035em;line-height:1.12}
+.section-heading h2,.about-copy h2,.contact-section h2{letter-spacing:-.025em;line-height:1.18}
+.project-info h3,.skill-panel h3,.journey-card h3{letter-spacing:-.015em}
+.brand{font-family:var(--display);letter-spacing:-.02em}
