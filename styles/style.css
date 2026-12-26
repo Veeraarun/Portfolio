@@ -214,3 +214,31 @@ h1,h2,h3,h4,h5,h6,.loader-message{font-family:var(--display);font-weight:600;let
 .section-heading h2,.about-copy h2,.contact-section h2{letter-spacing:-.025em;line-height:1.18}
 .project-info h3,.skill-panel h3,.journey-card h3{letter-spacing:-.015em}
 .brand{font-family:var(--display);letter-spacing:-.02em}
+
+
+/* Typography scale refinement: slightly larger reading text, calmer headings. */
+body{font-size:1.15rem;line-height:1.75}
+.hero h1{font-size:clamp(2.9rem,5.7vw,5rem);line-height:1.14}
+.section-heading h2,.about-copy h2{font-size:clamp(1.95rem,3.8vw,3.1rem);line-height:1.2}
+.contact-section h2{font-size:clamp(2.2rem,4.4vw,3.6rem);line-height:1.18}
+.project-info h3{font-size:1.2rem}
+.skill-panel h3{font-size:1.05rem}
+.journey-card h3{font-size:1.15rem}
+.loader-message{font-size:clamp(2rem,7vw,3rem)}
+.hero-description{font-size:1.05rem}
+.project-info p,.skill-panel p,.journey-card p,.about-copy>p:not(.eyebrow),.contact-description{font-size:.9rem}
+.section-note{font-size:.92rem}
+@media(max-width:900px){
+  .hero h1{font-size:clamp(2.8rem,6.4vw,4.1rem)}
+}
+@media(max-width:700px){
+  body{font-size:1.12rem}
+  .hero h1{font-size:clamp(2.9rem,10.5vw,4.5rem)}
+  .section-heading h2,.about-copy h2{font-size:2.25rem}
+  .contact-section h2{font-size:2.7rem}
+}
+@media(max-width:390px){
+  .hero h1{font-size:2.7rem}
+  .section-heading h2,.about-copy h2{font-size:2.05rem}
+  .contact-section h2{font-size:2.4rem}
+}
