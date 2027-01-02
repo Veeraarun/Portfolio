@@ -314,3 +314,163 @@ body{font-size:1.15rem;line-height:1.75}
   .contact-description,
   .section-note{font-size:1.05rem}
 }
+
+
+/* Unslop polish — preserve Veera's silver, charcoal and red identity. */
+:root {
+  --bg: #C0C0C0;
+  --surface: #D0D0D0;
+  --surface-2: #B5B5B5;
+  --line: rgba(42,42,42,.16);
+  --text: #2A2A2A;
+  --muted: #454545;
+  --accent: #E10600;
+}
+body {
+  background: #C0C0C0;
+  color: #2A2A2A;
+}
+.site-header {
+  background: rgba(192,192,192,.97);
+  backdrop-filter: none;
+  border-bottom: 1px solid rgba(42,42,42,.16);
+}
+.status-dot, .code-dot {
+  box-shadow: none;
+}
+.hero h1 {
+  font-weight: 600;
+  letter-spacing: -.035em;
+}
+.outline-text {
+  color: #2A2A2A;
+  -webkit-text-stroke: 0;
+}
+.visual-grid {
+  transform: none;
+  border-color: rgba(42,42,42,.15);
+  border-radius: 16px;
+  background-image:
+    linear-gradient(rgba(42,42,42,.045) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(42,42,42,.045) 1px,transparent 1px);
+}
+.portrait-frame {
+  border: 1px solid rgba(42,42,42,.22);
+  border-radius: 12px;
+  box-shadow: none;
+}
+.portrait-frame:after { display: none; }
+.floating-card {
+  border: 1px solid rgba(42,42,42,.18);
+  border-radius: 8px;
+  box-shadow: none;
+  background: #2A2A2A;
+  color: #C0C0C0;
+}
+.role-icon { color: #C0C0C0; }
+.button {
+  transition: color .16s ease, background-color .16s ease, border-color .16s ease;
+}
+.button:hover { transform: none; }
+.button-primary, .button-primary:hover {
+  background: #2A2A2A;
+  color: #FFFFFF;
+}
+.button-ghost {
+  background: transparent;
+  border-color: rgba(42,42,42,.28);
+}
+.button-ghost:hover {
+  background: rgba(42,42,42,.06);
+  border-color: rgba(42,42,42,.5);
+}
+.project-card {
+  background: #2A2A2A;
+  border: 1px solid rgba(42,42,42,.18);
+  border-radius: 12px;
+  transition: border-color .16s ease;
+}
+.project-card:hover {
+  transform: none;
+  border-color: rgba(225,6,0,.65);
+}
+.project-card:hover .project-image img { transform: none; }
+.project-info { color: #F0F0F0; }
+.project-info p { color: #D0D0D0; }
+.project-topline { color: #C0C0C0; }
+.project-status { color: #F06A63; }
+.project-image { background: #383838; }
+.image-link {
+  background: #2A2A2A;
+  color: #FFFFFF;
+  border: 1px solid rgba(192,192,192,.2);
+}
+.text-card-art {
+  background: #383838;
+  color: #F06A63;
+}
+.text-card-art span:nth-child(2) { color: #C0C0C0; }
+.skill-panel, .journey-card {
+  background: #D0D0D0;
+  border-color: rgba(42,42,42,.18);
+  border-radius: 12px;
+}
+.skill-panel-large { background: #D0D0D0; }
+.skill-panel p, .journey-card p, .about-copy>p:not(.eyebrow) {
+  color: #454545;
+}
+.tag-row span, .skill-pills span {
+  border-color: rgba(42,42,42,.2);
+  background: rgba(42,42,42,.045);
+}
+.about-photo {
+  border-color: rgba(42,42,42,.18);
+  border-radius: 12px;
+}
+.contact-section {
+  background: #2A2A2A;
+  border: 1px solid rgba(42,42,42,.2);
+  border-radius: 14px;
+}
+.contact-card {
+  background: #383838;
+  border-color: rgba(192,192,192,.2);
+}
+.resume-dialog {
+  border-color: rgba(42,42,42,.22);
+  box-shadow: 0 16px 48px rgba(0,0,0,.2);
+}
+.resume-dialog::backdrop { background: rgba(20,20,20,.72); }
+.resume-header { background: #2A2A2A; }
+.resume-footer { background: #2A2A2A; }
+.site-loader {
+  background: #C0C0C0;
+  animation-duration: .3s;
+}
+.loader-message { font-weight: 600; letter-spacing: -.025em; }
+.loader-track { background: rgba(42,42,42,.16); }
+.loader-track span { box-shadow: none; background: #E10600; }
+.eyebrow, .journey-label, .contact-card-label {
+  letter-spacing: .04em;
+  font-weight: 500;
+}
+@media (max-width: 700px) {
+  .nav-list {
+    background: #C0C0C0;
+    box-shadow: 0 12px 24px rgba(42,42,42,.08);
+  }
+  .nav-list a { color: #2A2A2A; }
+  .nav-list a:hover, .nav-list a.active { color: #B80500; }
+  .nav-list .nav-contact {
+    color: #B80500;
+    border-color: rgba(42,42,42,.25);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+  }
+}
