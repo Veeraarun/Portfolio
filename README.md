@@ -49,3 +49,7 @@ Portfolio/
 - GitHub: https://github.com/Veeraarun
 - LinkedIn: https://www.linkedin.com/in/veera-arun-v
 - Email: veeraarun690@gmail.com
+
+
+## Design credit
+The visual polish process was informed by **Unslop** by Damir Sokolovsky, licensed under CC BY 4.0: https://github.com/heydamir/unslop
